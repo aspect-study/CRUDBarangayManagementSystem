@@ -1,0 +1,40 @@
+CREATE DATABASE barangay_db;
+USE barangay_db;
+
+CREATE TABLE residents (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    first_name VARCHAR(50) NOT NULL,
+    middle_name VARCHAR(50),
+    last_name VARCHAR(50) NOT NULL,
+    birth_date DATE NOT NULL,
+    gender CHAR(1) NOT NULL,
+    civil_status VARCHAR(20) NOT NULL,
+    address TEXT NOT NULL,
+    contact_number VARCHAR(20),
+    occupation VARCHAR(100),
+    voter_id VARCHAR(50)
+);
+
+INSERT INTO residents 
+    (first_name, middle_name, last_name, birth_date, gender, civil_status, 
+     address, contact_number, occupation, voter_id)
+VALUES
+    ('Juan Carlos', 'Santos', 'Dela Cruz', '1985-05-15', 'M', 'Married',
+     'Block 15 Lot 7 Sampaguita Street, Brgy. San Antonio', '0917-123-4567',
+     'Tricycle Driver', '1234-5678-9012'),
+    
+    ('Maria Cristina', 'Garcia', 'Reyes', '1990-08-22', 'F', 'Single',
+     '123 Maharlika Road, Brgy. San Antonio', '0918-234-5678',
+     'Elementary School Teacher', '2345-6789-0123'),
+    
+    ('Roberto', 'Mendoza', 'Bautista', '1978-03-10', 'M', 'Married',
+     '45 Mabuhay Avenue, Brgy. San Antonio', '0919-345-6789',
+     'Sari-sari Store Owner', '3456-7890-1234'),
+    
+    ('Ana Patricia', 'Cruz', 'Santos', '1995-11-30', 'F', 'Single',
+     'Unit 3A San Antonio Residences, Brgy. San Antonio', '0920-456-7890',
+     'Registered Nurse', '4567-8901-2345'),
+    
+    ('Miguel Antonio', 'Lim', 'Ramos', '1982-07-25', 'M', 'Married',
+     '78 Rizal Street, Brgy. San Antonio', '0921-567-8901',
+     'Barangay Tanod', '5678-9012-3456');
